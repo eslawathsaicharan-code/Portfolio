@@ -27,28 +27,44 @@ export const PROJECTS_DATA = [
       liveDemo: null // Set URL when deployed, null renders clean "Coming Soon / Local" status
     }
   },
+  
   {
     id: '02',
     num: '02',
-    title: 'AI SOC Copilot — Security Event Response',
-    category: 'Cybersecurity & AI Exploration',
-    description: 'An AI-assisted cybersecurity project exploring security event analysis and retrieval-augmented generation to support security event response.',
-    detailedSummary: 'Investigates how modern language models and retrieval mechanisms can accelerate log correlation and incident triage by synthesizing Wazuh security alerts into actionable analytical summaries for defensive responders.',
-    technologies: ['Python', 'Wazuh', 'RAG', 'LLMs'],
-    tags: ['Security Operations', 'Log Analysis', 'RAG Pipeline'],
+    title: 'SERC — AI Security Event Response Copilot',
+    category: 'AI & Cybersecurity | RAG-Based SOC Assistant',
+    description: 'An AI-powered security operations assistant that analyzes Wazuh alerts and generates contextual security explanations and mitigation recommendations using Retrieval-Augmented Generation.',
+    detailedSummary: 'Built an end-to-end RAG pipeline using FastAPI, Qdrant vector search, BGE embeddings and Groq LLM integration. The system retrieves security alerts from Wazuh Indexer, searches relevant cybersecurity knowledge, including MITRE ATT&CK and NIST CSF, and generates AI-assisted incident analysis and response guidance.',
+    technologies: [
+      'Python',
+      'FastAPI',
+      'Wazuh',
+      'Qdrant',
+      'RAG',
+      'BGE Embeddings',
+      'Groq LLM',
+      'Docker'
+    ],
+    tags: [
+      'Security Operations',
+      'Threat Analysis',
+      'Vector Search',
+      'AI-Assisted Incident Response'
+    ],
     type: 'security',
     accentColor: '#8B5CF6',
     gradient: 'from-purple-500/20 via-indigo-500/10 to-transparent',
     metrics: [
-      { label: 'Focus', value: 'Event Triage & RAG' },
-      { label: 'Log Source', value: 'Wazuh Alerts' },
-      { label: 'Backend', value: 'Python RAG Core' }
+      { label: 'SIEM', value: 'Wazuh Integration' },
+      { label: 'Vector Database', value: 'Qdrant' },
+      { label: 'AI Pipeline', value: 'RAG + Groq LLM' }
     ],
     links: {
-      github: 'https://github.com/eslawathsaicharan-code',
+      github: 'https://github.com/eslawathsaicharan-code/SERC-AI-Security-Copilot/tree/main/ESO-RAG',
       liveDemo: null
     }
   },
+
   {
     id: '03',
     num: '03',
